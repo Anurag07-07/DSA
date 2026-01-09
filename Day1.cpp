@@ -43,6 +43,50 @@ int main(int argc, char const *argv[])
   // reverse(nums.begin(),nums.begin()+k);
   // reverse(nums.begin()+k,nums.end());
 
+  //Check if The String is Palindrone or not
+  // string s = "abbaaa";
+  // bool flag = true;
+  // int left = 0,right = s.length()-1;
+  // while (left<right)
+  // {
+  //   if(s[left]!=s[right]){
+  //     flag = false;
+  //     break;
+  //   }
+  //   left++;right--;
+  // }
+  
+  // if (flag)
+  // {
+  //   cout<<"Palindrone";
+  // }else{
+  //   cout<<"Not Palindrone";
+  // }
+
+  //reverse the Array
+  // int left = 0,right = nums.size()-1;
+  // while (left<right)
+  // {
+  //   swap(nums[left],nums[right]);
+  //   left++;right--;
+  // }
+
+  //Two Sum Sorted
+  // int left = 0,right = nums.size()-1;
+  // int target = 8;
+  // while (left<right)
+  // {
+  //   int sum = nums[left]+nums[right];
+  //   if(sum==target){
+  //     cout<<left<<" "<<right<<endl;
+  //     break;
+  //   }else if (sum>target)
+  //   {
+  //     right--;
+  //   }else{
+  //     left++;
+  //   }
+  // }
   
 
   for(int x:nums){
